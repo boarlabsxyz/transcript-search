@@ -6,15 +6,15 @@ from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, PointStruct, VectorParams
 from sentence_transformers import SentenceTransformer
 
-from chunk import Chunk, chunk_all_transcripts
-from config import (
+from .chunk import Chunk, chunk_all_transcripts
+from .config import (
     COLLECTION_NAME,
     EMBEDDING_DIM,
     EMBEDDING_MODEL,
     QDRANT_HOST,
     QDRANT_PORT,
 )
-from parse_transcripts import parse_all_transcripts
+from .parse_transcripts import parse_all_transcripts
 
 
 def create_collection(client: QdrantClient) -> None:

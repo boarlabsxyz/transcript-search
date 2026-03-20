@@ -2,7 +2,7 @@
 
 from mcp.server.fastmcp import FastMCP
 
-from search_cli import search
+from .search_cli import search
 
 mcp = FastMCP("transcript-search")
 

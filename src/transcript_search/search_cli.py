@@ -6,7 +6,7 @@ from qdrant_client import QdrantClient
 from qdrant_client.models import FieldCondition, Filter, MatchAny, MatchValue
 from sentence_transformers import SentenceTransformer
 
-from config import (
+from .config import (
     COLLECTION_NAME,
     EMBEDDING_MODEL,
     QDRANT_HOST,

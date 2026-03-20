@@ -1,0 +1,20 @@
+[project]
+name = "transcript-search"
+version = "0.1.0"
+description = "MCP server for semantic search over meeting transcripts (multilingual: EN/UK/RU)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "qdrant-client>=1.9.0",
+    "sentence-transformers>=3.0.0",
+    "torch>=2.0.0",
+    "mcp[cli]>=1.0.0",
+]
+
+[project.scripts]
+transcript-search = "transcript_search:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

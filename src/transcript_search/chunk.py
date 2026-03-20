@@ -2,8 +2,8 @@
 
 from dataclasses import dataclass
 
-from config import MAX_CHUNK_TOKENS, OVERLAP_TURNS, TOKEN_ESTIMATE_DIVISOR
-from parse_transcripts import Transcript, Turn
+from .config import MAX_CHUNK_TOKENS, OVERLAP_TURNS, TOKEN_ESTIMATE_DIVISOR
+from .parse_transcripts import Transcript, Turn
 
 
 @dataclass

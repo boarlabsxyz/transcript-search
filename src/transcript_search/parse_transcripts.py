@@ -4,7 +4,7 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
-from config import TRANSCRIPTS_DIR
+from .config import TRANSCRIPTS_DIR
 
 # Matches: "Speaker Name HH:MM:SS"
 TURN_PATTERN = re.compile(r"^(.+?)\s+(\d{2}:\d{2}:\d{2})\s*$")
